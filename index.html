@@ -2890,7 +2890,7 @@
         document.addEventListener('DOMContentLoaded', async function() {
             console.log('Aplicação iniciando...');
             
-            await window.loginOk;
+            await new Promise(resolve => setTimeout(resolve, 1000));
             
             if (!window.firebaseApp) {
                 console.error('Firebase não carregou corretamente');
@@ -6102,6 +6102,5 @@
             }, 5000);
         }
     </script>
-trecho-login-acessos.html
 </body>
 </html>
